@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Ad Library Research bot</title></head>
+<body style="font:16px/1.5 -apple-system,sans-serif;max-width:640px;margin:40px auto;padding:0 16px">
+<h1>Ad Library Research bot</h1>
+<p>A small, personal product-research tool. It reads the public product data (<code>/products/&lt;handle&gt;.js</code>) of online stores to note a product's price, title and photo.</p>
+<ul>
+<li>At most 150 pages a day, one at a time, 2–5 seconds apart.</li>
+<li>It stops for at least an hour when a store answers <code>429 Too Many Requests</code>.</li>
+<li>Requests are signed with <a href="https://datatracker.ietf.org/doc/draft-meunier-web-bot-auth-architecture/">Web Bot Auth</a>; the public key is at <a href="/.well-known/http-message-signatures-directory">/.well-known/http-message-signatures-directory</a>.</li>
+</ul>
+<p>User-Agent: <code>AdLibraryResearch/1.0 (+https://snippetdsata-lab.github.io)</code></p>
+</body></html>
